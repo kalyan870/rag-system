@@ -1,6 +1,6 @@
-# Production RAG System
+# Hybrid-Search RAG System
 
-Enterprise-grade document Q&A system with hybrid search, reranking, and evaluation pipelines.
+Document question answering with hybrid retrieval, reranking, and an evaluation pipeline.
 
 ![RAG system architecture and process flow](<rag for Production RAG Application.png>)
 
