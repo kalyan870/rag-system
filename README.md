@@ -1,5 +1,7 @@
 # RAG System
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Frag-system-181717?style=flat-square&logo=github)](https://github.com/kalyan870/rag-system) [![Primary language](https://img.shields.io/badge/Primary%20language-Dockerfile-2563eb?style=flat-square)](https://github.com/kalyan870/rag-system) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://rag-chatbot-xi-beryl.vercel.app/)
+
 Document Q&A with ingestion, semantic and keyword retrieval, reranking, and cited answers.
 
 **Live showcase:** [rag-chatbot-xi-beryl.vercel.app](https://rag-chatbot-xi-beryl.vercel.app/)  
