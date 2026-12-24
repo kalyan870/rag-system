@@ -10,6 +10,12 @@ Document Q&A with ingestion, semantic and keyword retrieval, reranking, cited an
 
 The repository runtime is a Streamlit client plus a FastAPI service. The public Vercel showcase is linked separately; the source here does not contain its Vercel frontend. The API health route returned `200` when this README was updated. That confirms the health endpoint only, not a full upload-to-answer production test.
 
+## Live preview
+
+![Live screenshot of Hybrid-Search RAG System](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://rag-chatbot-xi-beryl.vercel.app/)
+
 ## Architecture
 
 ![RAG System architecture implemented in this repository](docs/images/rag-system-architecture.png)
