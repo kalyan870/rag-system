@@ -1,5 +1,13 @@
 # Hybrid-Search RAG System
 
+<!-- live-demo:start -->
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://rag-chatbot-xi-beryl.vercel.app/)
+
+🌐 **Live App:** [https://rag-chatbot-xi-beryl.vercel.app/](https://rag-chatbot-xi-beryl.vercel.app/)
+
+<!-- live-demo:end -->
+
+
 [![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Frag-system-181717?style=flat-square&logo=github)](https://github.com/kalyan870/rag-system) [![Primary language](https://img.shields.io/badge/Primary%20language-Dockerfile-2563eb?style=flat-square)](https://github.com/kalyan870/rag-system) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://rag-chatbot-xi-beryl.vercel.app/)
 
 Document Q&A with ingestion, semantic and keyword retrieval, reranking, cited answers, and an evaluation pipeline.
