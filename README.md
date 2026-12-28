@@ -8,7 +8,7 @@
 <!-- live-demo:end -->
 
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Frag-system-181717?style=flat-square&logo=github)](https://github.com/kalyan870/rag-system) [![Primary language](https://img.shields.io/badge/Primary%20language-Dockerfile-2563eb?style=flat-square)](https://github.com/kalyan870/rag-system) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://rag-chatbot-xi-beryl.vercel.app/)
+[![GitHub repository](https://img.shields.io/static/v1?label=GitHub&message=kalyan870%2Frag-system&color=181717&style=flat-square&logo=github)](https://github.com/kalyan870/rag-system) [![Primary language](https://img.shields.io/badge/Primary%20language-Dockerfile-2563eb?style=flat-square)](https://github.com/kalyan870/rag-system) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://rag-chatbot-xi-beryl.vercel.app/)
 
 Document Q&A with ingestion, semantic and keyword retrieval, reranking, cited answers, and an evaluation pipeline.
 
